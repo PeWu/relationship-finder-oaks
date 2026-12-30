@@ -1,0 +1,31 @@
+{
+  "name": "relationship-finder-oaks",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PeWu/relationship-finder-oaks.git"
+  },
+  "scripts": {
+    "dev": "oaks dev",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "oaks pack --entry src/index.ts --out dist/plugin.js --manifest manifest.json --manifest-out dist/manifest.json",
+    "validate": "oaks validate --manifest dist/manifest.json --bundle dist/plugin.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@oaksjs/plugin": "^1.0.0"
+  },
+  "devDependencies": {
+    "@oaksjs/devtools": "^1.0.0",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
