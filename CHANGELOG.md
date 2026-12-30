@@ -1,5 +1,7 @@
 # Changelog
 
-## 0.1.0
+## [1.0.0] - 2026-12-30
 
-- Initial release of Relationship Finder with blood, marital, and degrees-of-separation pathfinding, generation-aligned diagrams, narrow-pane step trails, configurable sibling display, pedigree collapse expansion, adoption awareness, 15 locales, and SVG, PNG, and print exports.
+- Initial stable release of Relationship Finder with blood, marital, and degrees-of-separation pathfinding, automatic live selection tracking, and two-person search with one-click swapping.
+- Add generation-aligned relationship diagrams, automatic narrow-pane vertical step trails, configurable sibling display (via shared parents or direct link), pedigree collapse expansion, and adoption/non-biological link indicators.
+- Support all 15 OAKS locales, light and dark themes, and SVG, PNG, and printable HTML exports.
