@@ -308,6 +308,7 @@ class RelationshipFinderController {
       },
     });
     this.viewport.ensureMounted();
+    this.viewport.setTheme(this.theme);
 
     // Wire SVG node clicks / double-clicks / keyboard activation
     const svgEl = this.viewport.getSvg();
